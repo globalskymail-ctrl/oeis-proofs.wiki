@@ -12,7 +12,7 @@ This page highlights selected mathematical discoveries, proof strategies, conjec
 
 Consider integers satisfying
 
-$$\omega(n)+\Omega(n)=\operatorname{sopf}(n),$$
+$$\omega(n)+\Omega(n)=\mathrm{sopf}(n),$$
 
 where the functions count distinct prime factors, prime factors with multiplicity, and the sum of distinct prime factors, respectively.
 
@@ -38,13 +38,13 @@ $$a(n)=O(n^{1/3}).$$
 
 The denominator condition defining the sequence leads to the inequality
 
-$$k\leq \tau(kn)\leq \tau(k)\tau(n),$$
+$$k\leq\tau(kn)\leq\tau(k)\tau(n),$$
 
 where $\tau$ is the divisor-counting function.
 
 Applying classical divisor bounds yields a substantially stronger conclusion:
 
-$$a(n)=O_\varepsilon(n^\varepsilon)$$
+$$a(n)=O_{\varepsilon}(n^{\varepsilon})$$
 
 for every $\varepsilon>0$.
 
@@ -60,7 +60,7 @@ The argument also provides a finite search bound for possible witnesses.
 
 Consider the coefficients arising from
 
-$$(2+\sqrt2+\sqrt3)^n.$$
+$$(2+\sqrt{2}+\sqrt{3})^n.$$
 
 Reduction modulo primes converts the problem into an investigation of powers of elements in finite rings.
 
@@ -94,7 +94,7 @@ Reference: [[Strings of Congruent Primes — D. K. L. Shiu](https://doi.org/10.1
 
 Let $L(p;2)$ denote the least prime $q\geq p$ satisfying
 
-$$q\equiv2\pmod p.$$
+$$q\equiv 2\pmod{p}.$$
 
 The conjectured bound is
 
@@ -116,7 +116,7 @@ Consider primes for which $p^6-1$ has unusually few divisors.
 
 Using the distribution of primes in arithmetic progressions and second-moment estimates, a related theorem establishes that, for every fixed $B>0$,
 
-$$\#\{p\leq X:\ p\text{ prime},\ \tau(p^6-1)\leq B\}=o(\pi(X)).$$
+$$|\{p\leq X:\ p\ \mathrm{prime},\ \tau(p^6-1)\leq B\}|=o(\pi(X)).$$
 
 This establishes relative density zero among the primes but does not establish finiteness or certify the completeness of the known list.
 
